@@ -1,0 +1,29 @@
+{
+  "repo": "Acer-TravelMate-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Acer TravelMate",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer TravelMate (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "acer",
+    "travelmate"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Acer/TravelMate/P238-M P259-MG",
+      "slug": "acer-travelmate-p238-m-p259-mg-efi",
+      "title_en": "Acer TravelMate P238-M P259-MG",
+      "folder": "Acer-TravelMate-P238-M-P259-MG",
+      "version": "1.0.8"
+    }
+  ]
+}
