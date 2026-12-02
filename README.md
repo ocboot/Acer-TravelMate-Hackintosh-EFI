@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Acer TravelMate P238-M P259-MG** — [EFI Download](https://github.com/ocboot/Acer-TravelMate-Hackintosh-EFI/releases/download/latest/Acer-TravelMate-P238-M-P259-MG-EFI.7z) · [Details](https://ocboot.com/acer-travelmate-p238-m-p259-mg-efi/)
+- **Acer TravelMate P238-M P259-MG** — [EFI Download](https://github.com/ocboot/Acer-TravelMate-Hackintosh-EFI/releases/download/latest/Acer-TravelMate-P238-M-P259-MG-EFI.7z) · [Details](https://ocboot.com/acer-travelmate-p238-m-p259-mg-hackintosh-efi/)
 
 ## Installation Guide
 
